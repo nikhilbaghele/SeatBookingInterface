@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+
+#seatContainer {
+    display: grid;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.seat {
+    width: 43px;
+    height: 43px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.available {
+    background-color: rgb(93, 255, 93);
+}
+
+.blocked {
+    background-color: red;
+    cursor: not-allowed;
+}
+
+.booked {
+    background-color: grey;
+}
+
+#countDisplay {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
